@@ -1,0 +1,18 @@
+[
+  {
+    "id": "rescate-imagenes",
+    "nombre": "Rescate de Imágenes",
+    "version": "v1.0",
+    "plataforma": "Windows · Portable (.exe)",
+    "icono": "/icons/rescate-512.png",
+    "resumen": "Recorre carpetas o discos desordenados, filtra miniaturas, evita duplicados por SHA-256 y copia todas tus imágenes numeradas con registro CSV de origen.",
+    "detalles": [
+      "Escaneo previo con tamaño mínimo configurable en KB y pausa/cancelación.",
+      "Numeración correlativa continua y detección de duplicados exactos (SHA-256).",
+      "Copia segura sin modificar ni borrar archivos originales; no requiere Python."
+    ],
+    "github_url": "https://github.com/21programado/rescateimagenes73",
+    "release_url": "https://github.com/21programado/rescateimagenes73/releases/tag/v1.0",
+    "descarga_url": "https://github.com/21programado/rescateimagenes73/releases/download/v1.0/RescateImagenes.exe"
+  }
+]
