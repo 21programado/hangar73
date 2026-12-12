@@ -24,7 +24,7 @@
     "resumen": "Aplicación de escritorio ligera en Python y Tkinter para seleccionar un archivo de video local, definir uno o varios fragmentos por tiempo y unirlos en un único archivo .mp4.",
     "detalles": [
      "Selección de video local y definición de múltiples fragmentos (SS, MM:SS o HH:MM:SS).",
-      "Unión de los fragmentos elegidos en un único archivo .mp4.
+      "Unión de los fragmentos elegidos en un único archivo .mp4.",
        "Ejecutable portátil para Windows (RecortadorVideoLocal.exe)."
     ],
     "github_url": "https://github.com/21programado/videocutter73",
