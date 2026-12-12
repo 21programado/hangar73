@@ -14,5 +14,21 @@
     "github_url": "https://github.com/21programado/rescateimagenes73",
     "release_url": "https://github.com/21programado/rescateimagenes73/releases/tag/v1.0",
     "descarga_url": "https://github.com/21programado/rescateimagenes73/releases/download/v1.0/RescateImagenes.exe"
+  },
+  {
+    "id": "video-cutter",
+    "nombre": "Recortador de video local",
+    "version": "v1.0",
+    "plataforma": "Windows · Portable (.exe)",
+    "icono": "/icons/video_cutter-512.png",
+    "resumen": "Aplicación de escritorio ligera en Python y Tkinter para seleccionar un archivo de video local, definir uno o varios fragmentos por tiempo y unirlos en un único archivo .mp4.",
+    "detalles": [
+     "Selección de video local y definición de múltiples fragmentos (SS, MM:SS o HH:MM:SS).",
+      "Unión de los fragmentos elegidos en un único archivo .mp4.
+       "Ejecutable portátil para Windows (RecortadorVideoLocal.exe)."
+    ],
+    "github_url": "https://github.com/21programado/videocutter73",
+    "release_url": "https://github.com/21programado/videocutter73/releases/tag/v1.0",
+    "descarga_url": "https://github.com/21programado/videocutter73/releases/download/v1.0/RecortadorVideoLocal.exe"
   }
 ]
