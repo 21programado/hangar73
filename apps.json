@@ -46,5 +46,21 @@
     "github_url": "https://github.com/21programado/visoreml73",
     "release_url": "https://github.com/21programado/visoreml73/releases/tag/v1.0",
     "descarga_url": "https://github.com/21programado/visoreml73/releases/download/v1.0/VisorEML.exe"
+  },
+  {
+    "id": "agrupar-audios",
+    "nombre": "Agrupar Audios",
+    "version": "v1.0",
+    "plataforma": "Windows · Portable (.exe)",
+    "icono": "/icons/agrupar_audio.png",
+    "resumen": "Aplicación de escritorio en Python (Tkinter) con interfaz gráfica para buscar archivos de audio, copiarlos o moverlos a una carpeta destino, evitar duplicados exactos por contenido (SHA-256), renombrarlos de forma secuencial y generar un CSV de correspondencia con metadatos y duración.",
+    "detalles": [
+     "Copiar o Mover: elegí entre mantener los archivos originales intactos (copiar) o trasladarlos a la carpeta de destino (mover, con confirmación previa)",
+      "Detección de duplicados exactos: calcula el hash SHA-256 por bloques para omitir archivos idénticos sin cargar archivos grandes enteros en memoria",
+       "Renombrado secuencial configurable: definí el prefijo (ej. audio, track, clase) y la cantidad de dígitos de relleno (001, 0001, etc.)"
+    ],
+    "github_url": "https://github.com/21programado/agruparaudio73",
+    "release_url": "https://github.com/21programado/agruparaudio73/releases/tag/v1.0",
+    "descarga_url": "https://github.com/21programado/agruparaudio73/releases/download/v1.0/AgrupadorAudios.exe"
   }
 ]
