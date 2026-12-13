@@ -72,10 +72,7 @@
     "resumen": "Aplicación de escritorio en Python (Tkinter) pensada para escuchar audios largos —como clases, charlas o grabaciones— y marcar, ordenar, guardar y exportar múltiples fragmentos en lote con etiquetas e índice CSV, utilizando ffmpeg (vía imageio-ffmpeg) y pygame para la vista previa.",
     "detalles": [
      "Marcación rápida de tramos: reproducí el audio, saltá hacia adelante o atrás (-15s, -5s, +5s, +15s), marcá Inicio y Fin y asigná una etiqueta o tema a cada fragmento.",
-      "Gestión de fragmentos: editá tiempos (HH:MM:SS, MM:SS o segundos), escuchá un tramo específico antes de exportar, reordená la lista (Subir / Bajar) o quitá tramos.",
-       "Guardar y cargar marcas (.json): guardá tus puntos de corte para continuar después o reutilizarlos.",
-       "Exportación en lote: generá todos los clips de una vez con prefijo, numeración automática y etiqueta limpia en el nombre de archivo. ",
-       "Formatos de audio soportados: .mp3, .wav, .ogg, .flac, .m4a, .aac, .wma, .opus, .aiff, .alac"
+     "Formatos de audio soportados: .mp3, .wav, .ogg, .flac, .m4a, .aac, .wma, .opus, .aiff, .alac"
     ],
     "github_url": "https://github.com/21programado/recortaraudio73",
     "release_url": "https://github.com/21programado/recortaraudio73/releases/tag/v1.0",
