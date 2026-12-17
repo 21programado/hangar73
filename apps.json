@@ -72,10 +72,25 @@
     "resumen": "Aplicación de escritorio en Python (Tkinter) pensada para escuchar audios largos —como clases, charlas o grabaciones— y marcar, ordenar, guardar y exportar múltiples fragmentos en lote con etiquetas e índice CSV, utilizando ffmpeg (vía imageio-ffmpeg) y pygame para la vista previa.",
     "detalles": [
      "Marcación rápida de tramos: reproducí el audio, saltá hacia adelante o atrás (-15s, -5s, +5s, +15s), marcá Inicio y Fin y asigná una etiqueta o tema a cada fragmento.",
-     "Formatos de audio soportados: .mp3, .wav, .ogg, .flac, .m4a, .aac, .wma, .opus, .aiff, .alac"
+       "Formatos de audio soportados: .mp3, .wav, .ogg, .flac, .m4a, .aac, .wma, .opus, .aiff, .alac"
     ],
     "github_url": "https://github.com/21programado/recortaraudio73",
     "release_url": "https://github.com/21programado/recortaraudio73/releases/tag/v1.0",
     "descarga_url": "https://github.com/21programado/recortaraudio73/releases/download/v1.0/RecortadorAudios.exe"
+  },
+  {
+    "id": "redimensionar-imagen",
+    "nombre": "Pixel 73",
+    "version": "v1.0",
+    "plataforma": "Windows · Portable (.exe)",
+    "icono": "/icons/redimen.png",
+    "resumen": "Aplicación de escritorio simple en Python, Tkinter y Pillow (PIL) para abrir una imagen local, redimensionarla manteniendo la proporción y guardarla en formatos clásicos, incluido .ico",
+    "detalles": [
+     "Redimensionar: ajusta el tamaño por porcentaje o por píxeles (ancho y alto), con opción de mantener la proporción original y previsualizar las dimensiones finales.",
+       "Convertir formato: guarda en PNG, JPG, WEBP, BMP o ICO."
+    ],
+    "github_url": "https://github.com/21programado/pixel73",
+    "release_url": "https://github.com/21programado/pixel73/releases/tag/v1.0",
+    "descarga_url": "https://github.com/21programado/pixel73/releases/download/v1.0/pixel73.exe"
   }
 ]
