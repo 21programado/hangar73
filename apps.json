@@ -72,7 +72,7 @@
     "resumen": "Aplicación de escritorio en Python (Tkinter) pensada para escuchar audios largos —como clases, charlas o grabaciones— y marcar, ordenar, guardar y exportar múltiples fragmentos en lote con etiquetas e índice CSV, utilizando ffmpeg (vía imageio-ffmpeg) y pygame para la vista previa.",
     "detalles": [
      "Nueva versión. Se incorpora unión en un solo audio, tres modos de salida, milisegundos en reloj/tabla, botones separadores para agregar y actualizar",
-       "Formatos de audio soportados: .mp3, .wav, .ogg, .flac, .m4a, .aac, .wma, .opus, .aiff, .alac",
+       "Formatos de audio soportados: .mp3, .wav, .ogg, .flac, .m4a, .aac, .wma, .opus, .aiff, .alac"
     ],
     "github_url": "https://github.com/21programado/recortaraudio73",
     "release_url": "https://github.com/21programado/recortaraudio73/releases/tag/v2.0",
