@@ -99,7 +99,7 @@
     "version": "v1.0",
     "plataforma": "Windows · Portable (.exe)",
     "icono": "/icons/grabadora_pantalla.png",
-    "resumen": "Grabadora de Pantalla (Windows). Utilidad de escritorio minimalista en Python para grabar la pantalla en .mp4",
+    "resumen": "Grabadora de Pantalla (Windows). Utilidad de escritorio minimalista en Python para grabar la pantalla en .mp4 (no incluye audio)",
     "detalles": [
      "Dos modos directos: *Toda la pantalla* o *Dibujar rectángulo* (abre el selector al instante y permite redibujar).",
        "Guardado predecible: guarda automáticamente los .mp4 junto al ejecutable (con respaldo a Videos->Grabaciones"
