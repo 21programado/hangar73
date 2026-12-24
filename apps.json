@@ -92,5 +92,20 @@
     "github_url": "https://github.com/21programado/pixel73",
     "release_url": "https://github.com/21programado/pixel73/releases/tag/v1.0",
     "descarga_url": "https://github.com/21programado/pixel73/releases/download/v1.0/pixel73.exe"
+  },
+  {
+    "id": "grabadora-pantalla",
+    "nombre": "Grabadora de Pantalla",
+    "version": "v1.0",
+    "plataforma": "Windows · Portable (.exe)",
+    "icono": "/icons/grabadora_pantalla.png",
+    "resumen": "Grabadora de Pantalla (Windows). Utilidad de escritorio minimalista en Python para grabar la pantalla en .mp4",
+    "detalles": [
+     "Dos modos directos: *Toda la pantalla* o *Dibujar rectángulo* (abre el selector al instante y permite redibujar).",
+       "Guardado predecible: guarda automáticamente los .mp4 junto al ejecutable (con respaldo a Videos\Grabaciones si la carpeta no permite escritura) y muestra un aviso con la ruta final"
+    ],
+    "github_url": "https://github.com/21programado/grabarpantalla",
+    "release_url": "https://github.com/21programado/grabarpantalla/releases/tag/v1.0",
+    "descarga_url": "https://github.com/21programado/grabarpantalla/releases/download/v1.0/GrabadoraPantalla.exe"
   }
 ]
